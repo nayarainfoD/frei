@@ -1,0 +1,135 @@
+.cadastro-container {
+  max-width: 900px; 
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     
+
+}
+
+
+.formulario {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  border: 2px solid #0077ff;
+  margin-bottom: 20px;
+  padding-left: 10px;
+}
+
+.formulario label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.btn-entrar {
+  width: 100%;
+  padding: 12px;
+  background-color: #1d1b2f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-entrar:hover {
+  background-color: #3a3860;
+}
+
+.footer-section {
+  display: flex;
+  justify-content: center; 
+  gap: 30px; 
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-card {
+  width: 300px; 
+  background: #f2f8ff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.cabecalho-feira {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  gap: 40px;                
+  padding: 20px 0;
+  background-color: #dde9f4;  
+  border-bottom: 2px solid #2e6cd1;  
+}
+
+.logo-lateral {
+  width: 80px;
+  height: auto;
+}
+
+.centro-topo {
+  text-align: center;
+  max-width: 300px;
+}
+
+.logo-centro {
+  width: 60px;
+  margin-bottom: 5px;
+}
+
+.centro-topo h2 {
+  font-size: 18px;
+  margin: 5px 0;
+  font-weight: 600;
+  text-transform: none; 
+}
+
+.data-evento {
+  background-color: #b3e5fc;
+  border-radius: 6px;
+  padding: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.subinfo {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.subinfo span {
+  font-size: 10px;
+  color: #333;
+}
+
+.xer{
+  color: #0077ff;
+}
